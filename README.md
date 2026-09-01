@@ -4,7 +4,7 @@ Bomb Jack is a small game made with C++ and took 2 weeks to make.
 The goal of Bomb Jack is to collect all bombs while avoiding the enemies.  
 Can you survive all 5 stages?
 
-![Bomb Jack Screenshot](Screenshots/Bomb_Jack_Screenshot.png)
+![Bomb Jack Screenshot](screenshots/Bomb_Jack_Screenshot.png)
 ---
 
 #### Features
